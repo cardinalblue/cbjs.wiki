@@ -1,4 +1,4 @@
-# Setup:
+## 1. Initial Setup:
 
 0. Create a directory for the project, and add source files (preferably under a subdirectory).
 1. Create a `package.json`, or run `npm init`:
@@ -31,3 +31,28 @@
   "homepage": "https://github.com/cardinalblue/cbjs#readme"
 }
 ```
+
+## 2. Install the dependencies:
+
+- General dependencies: 
+
+`npm install react`
+`npm install rxjs`
+
+etc.
+
+You might also need the types to be installed:
+
+`npm install @types/react`
+
+- Make sure TypeScript is installed:
+
+`npm install -D typescript`
+
+- Make sure Babel dependencies are installed:
+
+`npm install -D @babel/core @babel/preset-env @babel/preset-typescript`
+
+- For tests install the Jest dependencies:
+
+`npm install -D jest ts-jest babel-jest @types/jest`
