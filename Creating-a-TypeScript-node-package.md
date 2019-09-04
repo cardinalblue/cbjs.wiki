@@ -1,7 +1,7 @@
 ## 1. Initial Setup:
 
-0. Create a directory for the project, and add source files (preferably under a subdirectory).
-1. Create a `package.json`, or run `npm init`:
+- Create a directory for the project, and add source files (preferably under a subdirectory, e.g. `/src`).
+- Create a `package.json`, or run `npm init`:
 
 ```
 {
