@@ -34,25 +34,25 @@
 
 ## 2. Install the dependencies:
 
-- General dependencies: 
+General dependencies: 
 
-`npm install react`
-`npm install rxjs`
+  `npm install react`
+  `npm install rxjs`
 
 etc.
 
 You might also need the types to be installed:
 
-`npm install @types/react`
+  `npm install @types/react`
 
-- Make sure TypeScript is installed:
+Make sure TypeScript is installed:
 
-`npm install -D typescript`
+  `npm install -D typescript`
 
-- Make sure Babel dependencies are installed:
+Make sure Babel dependencies are installed:
 
-`npm install -D @babel/core @babel/preset-env @babel/preset-typescript`
+  `npm install -D @babel/core @babel/preset-env @babel/preset-typescript`
 
-- For tests install the Jest dependencies:
+For tests install the Jest dependencies:
 
-`npm install -D jest ts-jest babel-jest @types/jest`
+  `npm install -D jest ts-jest babel-jest @types/jest`
