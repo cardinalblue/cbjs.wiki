@@ -36,8 +36,7 @@
 
 General dependencies: 
 
-  `npm install react`
-  `npm install rxjs`
+  `npm install react rxjs`
 
 etc.
 
@@ -56,3 +55,60 @@ Make sure Babel dependencies are installed:
 For tests install the Jest dependencies:
 
   `npm install -D jest ts-jest babel-jest @types/jest`
+
+## 3. TypeScript configuration
+
+In the root directory create a `tsconfig.json` file:
+
+```
+{
+  "compilerOptions": {
+    "target": "es5",
+    "module": "commonjs",
+    "declaration": true,
+    "outDir": "./dist",
+    "strict": true,
+    "esModuleInterop": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "**/__tests__/*"]
+}
+```
+
+## 4. Babel configuration
+
+In the root directory create a `babel.config.js` file:
+
+```
+module.exports = {
+  presets: [
+    [
+      '@babel/preset-env',
+      {
+        targets: {
+          node: 'current',
+        },
+      },
+    ],
+  ],
+};
+```
+
+## 5. Jest configuration
+
+In the root directory create a `jest.config.json` file:
+
+```
+{
+  "transform": {
+    "^.+\\.(t|j)sx?$": "ts-jest"
+  },
+  "testRegex": "(/__tests__/.*|(\\.|/)(test|spec))\\.(jsx?|tsx?)$",
+  "moduleFileExtensions": ["ts", "tsx", "js", "jsx", "json", "node"]
+}
+```
+
+To run tests do:
+
+`npm test`
+
