@@ -1,6 +1,22 @@
-## 1. Initial Setup:
+We have some code that we want to share between different TypeScript/Node projects, so we want to create an NPM package that we can import into both projects. 
+
+## 0. Collect the source:
 
 - Create a directory for the project, and add source files (preferably under a subdirectory, e.g. `/src`).
+- The files, such as `src/mylibrary.ts` would look like this:
+
+```
+import {Observable} from "rxjs"
+export function taplog<X>(label: string, ...vars: any[])
+  : (s: Observable<X>) => Observable<X> {
+  return (s: Observable<X>) => s.pipe(
+    tap(x => console.log(label, x, ...vars))
+  )
+}
+```
+
+## 1. Initial setup:
+
 - Create a `package.json`, or run `npm init`:
 
 ```
