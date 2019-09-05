@@ -24,7 +24,7 @@ export function taplog<X>(label: string, ...vars: any[])
   "name": "cbjs",
   "version": "0.7.0",
   "description": "Utilities and common functions and classes for TypeScript, React, RxJS projects",
-  "main": "src/index.ts",
+  "main": "dist/index.js",
   "scripts": {
     "test": "jest --config jest.config.json",
     "build": "tsc"
@@ -130,7 +130,7 @@ To run tests do:
 
 ## 6. Node module exporting
 
-In the `package.json` above we referred to a file as `  "main": "src/index.ts",`, which is main entry point to our package and allows us to use its definitions like:
+In the `package.json` above we referred to a file as `  "main": "dist/index.js",`, which is main entry point to our package and allows us to use its definitions like:
 
 `import { MyClass } from 'cbjs'`
 
@@ -149,11 +149,17 @@ export * from './input_streamer'
 
 etc.
 
-## 7. Push the package to GitHub:
+This `index.ts` file will get built into `index.js`.
+
+## 7. Build it:
+
+`npm build`
+
+## 8. Push the package to GitHub:
 
 The usual `git init` and [pushing to GitHub](https://help.github.com/en/articles/adding-an-existing-project-to-github-using-the-command-line).
 
-## 8. Importing and using our package:
+## 9. Importing and using our package:
 
 Once it is in GitHub we can use it in our other projects served directly from GitHub (we'll cover pushing it to the public `npm` repository in another blog post).
 
