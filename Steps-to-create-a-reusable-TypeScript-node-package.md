@@ -153,7 +153,7 @@ etc.
 
 The usual `git init` and [pushing to GitHub](https://help.github.com/en/articles/adding-an-existing-project-to-github-using-the-command-line).
 
-## 7. Importing and using our package:
+## 8. Importing and using our package:
 
 Once it is in GitHub we can use it in our other projects served directly from GitHub (we'll cover pushing it to the public `npm` repository in another blog post).
 
@@ -168,7 +168,7 @@ or
 And then as mentioned above, in our source files:
 
 ```
-import { MyClass } from 'cbjs
+import { MyClass } from 'cbjs'
 
 const m = new MyClass(100)
 ```
