@@ -8,7 +8,7 @@
   "name": "cbjs",
   "version": "0.7.0",
   "description": "Utilities and common functions and classes for TypeScript, React, RxJS projects",
-  "main": "index.js",
+  "main": "src/index.js",
   "scripts": {
     "test": "jest --config jest.config.json",
     "build": "tsc"
@@ -111,4 +111,28 @@ In the root directory create a `jest.config.json` file:
 To run tests do:
 
 `npm test`
+
+## 6. Node module exporting
+
+In the `package.json` above we referred to a file as `  "main": "src/index.js",`, which is main entry point to our package and allows us to use its definitions like:
+
+`import { MyClass } from 'cbjs'`
+
+So we create a file `src/index.ts` that pulls in all of our source files together:
+
+```
+export * from './util'
+export * from './util_react'
+export * from './util_rx'
+export * from './contexter'
+export * from './domainer'
+export * from './firestore_sync'
+export * from './firestore_sync_types'
+export * from './input_streamer'
+```
+
+etc.
+
+
+
 
