@@ -24,7 +24,7 @@ export function taplog<X>(label: string, ...vars: any[])
   "name": "cbjs",
   "version": "0.7.0",
   "description": "Utilities and common functions and classes for TypeScript, React, RxJS projects",
-  "main": "src/index.js",
+  "main": "src/index.ts",
   "scripts": {
     "test": "jest --config jest.config.json",
     "build": "tsc"
@@ -130,7 +130,7 @@ To run tests do:
 
 ## 6. Node module exporting
 
-In the `package.json` above we referred to a file as `  "main": "src/index.js",`, which is main entry point to our package and allows us to use its definitions like:
+In the `package.json` above we referred to a file as `  "main": "src/index.ts",`, which is main entry point to our package and allows us to use its definitions like:
 
 `import { MyClass } from 'cbjs'`
 
