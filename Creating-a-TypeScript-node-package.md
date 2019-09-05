@@ -1,6 +1,6 @@
 We have some code that we want to share between different TypeScript/Node projects, so we want to create an NPM package that we can import into both projects. 
 
-## 0. Collect the source:
+## 0. Collect the source files:
 
 - Create a directory for the project, and add source files (preferably under a subdirectory, e.g. `/src`).
 - The files, such as `src/mylibrary.ts` would look like this:
